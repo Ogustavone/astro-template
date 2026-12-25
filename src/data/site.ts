@@ -1,47 +1,47 @@
 export const site = {
   // Site & Company Info
   info: {
-    name: "GS",
-    fullName: "GS Soluções Digitais Ltda",
-    slogan: "Inovação sob medida para o seu negócio",
-    description: "Desenvolvimento de softwares sob medida e consultoria em tecnologia.",
-    url: "https://www.gs.com"
+    name: "Empresa",
+    fullName: "Nome da Empresa Ltda",
+    slogan: "Seu slogan aqui",
+    description: "Breve descrição sobre os serviços e soluções oferecidos pela empresa.",
+    url: "https://www.exemplo.com.br",
   },
 
   // Contact
   contact: {
-    phone: "+5555988887777",
-    phoneDisplay: "(55) 98888-7777",
-    email: "gs@gmail.com",
+    phone: "+5500900000000",
+    phoneDisplay: "(00) 90000-0000",
+    email: "contato@exemplo.com.br",
   },
 
   // Legal Data
   data: {
-    cnpj: "12345678000199",
-    cnpjDisplay: "12.345.678/0001-99",
-    legalName: "GS Soluções Digitais Ltda",
-    addressLocality: "Santa Maria",
-    addressRegion: "RS",
-    areaServed: "Santa Maria, Rio Grande do Sul",
+    cnpj: "00000000000000",
+    cnpjDisplay: "00.000.000/0000-00",
+    legalName: "Nome da Empresa Ltda",
+    addressLocality: "Sua Cidade",
+    addressRegion: "UF",
+    areaServed: "Sua Cidade, Seu Estado",
   },
 
   // Locations
   cities: [
     {
-      name: "Santa Maria",
-      description: "Atendimento completo para toda a região central.",
+      name: "Cidade 1",
+      description: "Descrição do atendimento ou serviços nesta região.",
     },
     {
-      name: "Porto Alegre",
-      description: "Consultoria presencial e suporte técnico local.",
+      name: "Cidade 2",
+      description: "Descrição do atendimento ou serviços nesta região.",
     },
   ],
 
   // Social
   socials: {
-    username: "@gs",
-    instagram: "https://www.instagram.com/gs/",
-    github: "https://github.com/gs",
-    linkedin: "https://www.linkedin.com/company/gs/",
+    username: "@suaempresa",
+    instagram: "https://www.instagram.com/suaempresa/",
+    github: "https://github.com/suaempresa",
+    linkedin: "https://www.linkedin.com/company/suaempresa/",
   },
 } as const;
